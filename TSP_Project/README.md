@@ -23,6 +23,7 @@ Projet Java pour résoudre le problème du voyageur de commerce (TSP) avec diff�
 
 ```bash
 mvn clean test
+```
 
 ## 📄 Fichier de matrice
 
