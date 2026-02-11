@@ -25,7 +25,16 @@ public class ClientUDP {
         try{
             int row = 0, col = 0;
             BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-            String  responce, res, grid;
+            String  responce, res, grid, input;
+
+            System.out.println("voullez vous afficher la grille? (oui/non)");
+            input = reader.readLine();
+            if(input.equals("oui")){
+                responce = sendDatagramPacket(-2, -2);
+                grid = responce;
+                desplayGrid(grid, rows, columns);
+            }
+
             while(true) {
                 System.out.print("Choisissez une ligne (0 à " + (rows - 1) + ") : ");
                 try {
@@ -54,7 +63,7 @@ public class ClientUDP {
             //res = receiveDatagramPacket();
             if(res.equals("true") || res.contains("tour invalide") || res.equals("position invalide")){
                 System.out.println(res);
-                //desplayMessage(rows, columns);
+                desplayMessage(rows, columns);
             }else{
                 System.out.println(res);
                 System.exit(0);
@@ -67,7 +76,6 @@ public class ClientUDP {
 
     public static String sendDatagramPacket(int row, int column) {
         try{
-            ds = new DatagramSocket();
             String input = row + " " + column;
             byte[] buffer = input.getBytes();
             DatagramPacket packet = new DatagramPacket(buffer, buffer.length, InetAddress.getByName("localhost"), 8000);
@@ -94,18 +102,34 @@ public class ClientUDP {
         int ligne = 0;
         int column = 0;
         try {
-            System.out.println("choisiss le nombre de lignes de ta grille");
-            BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-            ligne = Integer.parseInt(reader.readLine());
-            System.out.println("choisiss le nombre de colonnes de ta grille");
-            column = Integer.parseInt(reader.readLine());
-            //initializeAffichage(ligne, column);
-            String response = sendDatagramPacket(ligne, column);
-            System.out.println(response.split(";")[0]);
-            desplayGrid(response.split(";")[1], ligne, column);
-            while (true) {
-                desplayMessage(ligne, column);
+            System.out.println("est ce que tu as deja une grille? (oui/non)");
+            BufferedReader init = new BufferedReader(new InputStreamReader(System.in));
+            String gridInit = init.readLine();
+            if(gridInit.equals("non")){
+                System.out.println("choisiss le nombre de lignes de ta grille");
+                BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
+                ligne = Integer.parseInt(reader.readLine());
+                System.out.println("choisiss le nombre de colonnes de ta grille");
+                column = Integer.parseInt(reader.readLine());
+                ds = new DatagramSocket();
+                String response = sendDatagramPacket(ligne, column);
+                System.out.println(response.split(";")[0]);
+                //desplayGrid(response.split(";")[1], ligne, column);
             }
+            else {
+                ds = new DatagramSocket();
+                String response = sendDatagramPacket(-1, -1);
+                System.out.println(response.split(";")[0]);
+                ligne = Integer.parseInt(response.split(";")[2]);
+                System.out.println("nombre de lignes de la grille: " + ligne);
+                column = Integer.parseInt(response.split(";")[3]);
+                System.out.println("nombre de colonnes de la grille: " + column);
+                //desplayGrid(response.split(";")[1], ligne, column); 
+            }
+            //initializeAffichage(ligne, column);          
+            //while (true) {
+                desplayMessage(ligne, column);
+            //}
         }
         catch (Exception e) {
             System.out.println("Erreur lors de creaton de grid");

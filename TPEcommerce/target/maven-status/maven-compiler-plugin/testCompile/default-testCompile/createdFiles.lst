@@ -1,0 +1,5 @@
+TestBankTransferPayment.class
+TestCreditCardPayment.class
+TestCheckoutService.class
+TestPayPalPayment.class
+TestPaymentFactory.class

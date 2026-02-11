@@ -1,0 +1,4 @@
+com\tsp\factory\DistanceFactoryTest.class
+com\tsp\strategy\CheckoutServiceTest.class
+com\tsp\strategy\GreedyStrategyTest.class
+com\tsp\strategy\TabuSearchStrategyTest.class

@@ -59,7 +59,7 @@ public class Grid {
         String result = "";
         for (int i = 0; i < this.rows; i++) {
             for (int j = 0; j < this.columns; j++) {
-               result += this.grid[i][j] + " ";
+               result += this.grid[i][j] + "";
             }
             result += "\n";
         }

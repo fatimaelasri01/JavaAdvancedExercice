@@ -1,0 +1,6 @@
+paymentStrategy\PayPalPayment.class
+CheckoutService.class
+paymentStrategy\BankTransferPayment.class
+paymentStrategy\CreditCardPayment.class
+paymentStrategy\PaymentStrategy.class
+PaymentFactory.class
