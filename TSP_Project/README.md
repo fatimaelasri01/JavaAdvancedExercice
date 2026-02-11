@@ -29,6 +29,7 @@ mvn clean test
 
 Le fichier `matrixData.txt` doit être placé dans `src/test/resources/` et contenir :
 
+```bash
 A B C D E F G
 0 12 10 25 30 15 20
 12 0 8 15 20 25 18
@@ -37,6 +38,7 @@ A B C D E F G
 30 20 15 5 0 12 15
 15 25 30 20 12 0 8
 20 18 12 10 15 8 0
+```
 
 ## 📦 Dépendances
 
