@@ -1,8 +1,7 @@
 package com.tsp.service;
 
+import com.tsp.calculeDistance.DistanceManager;
 import com.tsp.model.City;
-
-import calculeDistance.DistanceManager;
 
 import java.util.List;
 

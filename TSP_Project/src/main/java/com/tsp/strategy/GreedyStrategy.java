@@ -3,10 +3,9 @@ package com.tsp.strategy;
 import java.util.ArrayList;
 import java.util.List;
 
+import com.tsp.calculeDistance.DistanceManager;
 import com.tsp.model.City;
 import com.tsp.model.Route;
-
-import calculeDistance.DistanceManager;
 
 public class GreedyStrategy implements TSPSolver {
 

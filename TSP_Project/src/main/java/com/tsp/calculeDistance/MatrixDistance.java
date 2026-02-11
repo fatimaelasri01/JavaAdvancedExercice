@@ -1,4 +1,4 @@
-package calculeDistance;
+package com.tsp.calculeDistance;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -8,7 +8,7 @@ Projet Java pour résoudre le problème du voyageur de commerce (TSP) avec diff�
 - `src/main/java/com/tsp/service/` : Services pour calculer les distances et les routes
 - `src/main/java/com/tsp/strategy/` : Stratégies de résolution du TSP (`TabuSearchStrategy`, `GreedyStrategy`, etc.)
 - `src/main/java/com/tsp/factory/` : Factories pour instancier les stratégies et les gestionnaires de distance
-- `src/main/java/calculeDistance/` : Implémentations des calculs de distance (`EuclideanDistance`, `MatrixDistance`)
+- `src/main/java/com/tsp/calculeDistance/` : Implémentations des calculs de distance (`EuclideanDistance`, `MatrixDistance`)
 - `src/main/java/com/tsp/config/` : Configuration pour Tabu Search
 - `src/test/java/` : Tests unitaires
 - `src/test/resources/` : Fichiers de données pour les tests (ex : `matrixData.txt`)

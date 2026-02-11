@@ -2,9 +2,9 @@ package com.tsp.factory;
 
 import org.junit.jupiter.api.*;
 
-import calculeDistance.DistanceManager;
-import calculeDistance.EuclideanDistance;
-import calculeDistance.MatrixDistance;
+import com.tsp.calculeDistance.DistanceManager;
+import com.tsp.calculeDistance.EuclideanDistance;
+import com.tsp.calculeDistance.MatrixDistance;
 
 import static org.junit.jupiter.api.Assertions.*;
 

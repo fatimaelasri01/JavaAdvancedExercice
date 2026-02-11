@@ -1,8 +1,8 @@
 package com.tsp.factory;
 
-import calculeDistance.DistanceManager;
-import calculeDistance.EuclideanDistance;
-import calculeDistance.MatrixDistance;
+import com.tsp.calculeDistance.DistanceManager;
+import com.tsp.calculeDistance.EuclideanDistance;
+import com.tsp.calculeDistance.MatrixDistance;
 
 public class DistanceFactory {
     public static DistanceManager getDistanceManager(String type, Object data) {

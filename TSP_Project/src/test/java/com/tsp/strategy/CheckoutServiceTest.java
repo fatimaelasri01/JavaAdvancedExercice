@@ -6,13 +6,12 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
+import com.tsp.calculeDistance.DistanceManager;
 import com.tsp.factory.DistanceFactory;
 import com.tsp.factory.StrategyFactory;
 import com.tsp.model.City;
 import com.tsp.model.Route;
 import com.tsp.service.RouteService;
-
-import calculeDistance.DistanceManager;
 
 public class CheckoutServiceTest {
 

@@ -11,12 +11,11 @@ import java.nio.file.Paths;
 
 import org.junit.jupiter.api.Test;
 
+import com.tsp.calculeDistance.DistanceManager;
 import com.tsp.factory.DistanceFactory;
 import com.tsp.model.City;
 import com.tsp.model.Route;
 import com.tsp.service.RouteService;
-
-import calculeDistance.DistanceManager;
 
 public class TabuSearchStrategyTest {
 

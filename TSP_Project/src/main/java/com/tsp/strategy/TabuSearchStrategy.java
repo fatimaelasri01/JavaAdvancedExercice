@@ -8,10 +8,8 @@ import java.util.Iterator;
 
 import com.tsp.model.Route;
 import com.tsp.service.RouteService;
-
-import calculeDistance.DistanceManager;
-
 import com.tsp.model.City;
+import com.tsp.calculeDistance.DistanceManager;
 import com.tsp.config.TabuSearchConfig;
 
 public class TabuSearchStrategy implements TSPSolver {

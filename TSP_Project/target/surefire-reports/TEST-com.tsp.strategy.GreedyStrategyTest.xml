@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="CA"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
-    <property name="sun.java.command" value="C:\Users\fatima el asri\AppData\Local\Temp\surefire13065897552218649733\surefirebooter-20260211015156115_3.jar C:\Users\fatima el asri\AppData\Local\Temp\surefire13065897552218649733 2026-02-11T01-51-55_277-jvmRun1 surefire-20260211015156115_1tmp surefire_0-20260211015156115_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\fatima el asri\AppData\Local\Temp\surefire624126732442427151\surefirebooter-20260211020926939_3.jar C:\Users\fatima el asri\AppData\Local\Temp\surefire624126732442427151 2026-02-11T02-09-26_332-jvmRun1 surefire-20260211020926939_1tmp surefire_0-20260211020926939_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\fatima el asri\Desktop\MQL1\JAVA\JAVA Exercice\JavaAdvancedExercice\TSP_Project\target\test-classes;C:\Users\fatima el asri\Desktop\MQL1\JAVA\JAVA Exercice\JavaAdvancedExercice\TSP_Project\target\classes;C:\Users\fatima el asri\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\fatima el asri\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\fatima el asri\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\fatima el asri\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\fatima el asri\.m2\repository\javax\servlet\javax.servlet-api\4.0.1\javax.servlet-api-4.0.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\fatima el asri\AppData\Local\Temp\surefire13065897552218649733\surefirebooter-20260211015156115_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\fatima el asri\AppData\Local\Temp\surefire624126732442427151\surefirebooter-20260211020926939_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
@@ -56,7 +56,7 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="testSolve" classname="com.tsp.strategy.GreedyStrategyTest" time="0.069">
+  <testcase name="testSolve" classname="com.tsp.strategy.GreedyStrategyTest" time="0.066">
     <system-out><![CDATA[Starting Greedy Strategy
 Initial city: A
 Current city: A | Nearest city: C | Distance: 10.0

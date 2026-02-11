@@ -1,4 +1,4 @@
-package calculeDistance;
+package com.tsp.calculeDistance;
 
 import com.tsp.model.City;
 
